@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Pablo Duobert — Senior UX / Product Designer & AI builder" width="100%">
+<img src="./banner.png" alt="Pablo Duobert — Senior UX / Product Designer & AI builder" width="100%">
 
 ### Senior UX / Product Designer — who ships.
 
